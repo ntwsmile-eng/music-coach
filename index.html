@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Музыкальный тренер</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; media-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#571a2c"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Тренер"><meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><link rel="icon" href="icons/192.png">
+<link rel="stylesheet" href="css/app.css">
+</head><body>
+<main id="app">
+  <section id="stage" aria-labelledby="name">
+    <header><b id="name"></b><span id="mic" hidden><i></i><span></span></span></header>
+    <div id="board"></div>
+    <div id="live" aria-live="off"></div>
+  </section>
+  <section id="panel" aria-live="polite"></section>
+</main>
+<noscript>Приложению нужен JavaScript.</noscript>
+<script src="js/version.js"></script>
+<script src="js/hearing/dsp.js"></script>
+<script src="js/hearing/takes.js"></script>
+<script src="js/hearing/ear.js"></script>
+<script src="js/core/content.js"></script>
+<script src="js/core/rules.js"></script>
+<script src="js/core/core.js"></script>
+<script src="js/text/ru.js"></script>
+<script src="js/audio/capture.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui/board.js"></script>
+<script src="js/ui/app.js"></script>
+</body></html>
